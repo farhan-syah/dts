@@ -6,7 +6,12 @@ Subject: command form, 50 characters, no trailing period. Body: bullets, one cha
 
 ## PR body
 
-Three headings maximum: what changed, why, how to check it. Each bullet names a path. Never restate the diff line by line.
+Write for public readers and reviewers. Three headings maximum: what changed, why, how to check it. Describe user-visible behavior, fixes, and impact in plain English. Never list internal file paths, function names, or code symbols. Readers can inspect the diff for code. Name public CLI commands, flags, endpoints, or breaking APIs only when readers need them to act.
+
+## Changelog and release notes
+
+Write for end users in plain English. Describe what users can now do, what changed, and what is fixed. Never list internal file paths, function names, or code symbols. Keep only public CLI flags, endpoints, or breaking API names when users must act on them.
+
 
 ## README and docs
 
