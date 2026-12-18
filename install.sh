@@ -50,6 +50,7 @@ HARNESSES=(
   "opencode|opencode|$HOME/.config/opencode/skills|$HOME/.config/opencode/AGENTS.md|no"
   "pi|pi|$HOME/.pi/agent/skills|$HOME/.pi/agent/AGENTS.md|no"
   "gemini|gemini||$HOME/.gemini/GEMINI.md|no"
+  "antigravity|agy|$HOME/.gemini/config/skills|$HOME/.gemini/config/GEMINI.md|no"
   "copilot|copilot||$HOME/.copilot/copilot-instructions.md|no"
   "amp|amp||$HOME/.config/amp/AGENTS.md|no"
   "kiro|kiro||$HOME/.kiro/steering/dts.md|no"
@@ -247,7 +248,7 @@ fi
 
 if [[ $detected -eq 0 ]]; then
   say "No supported harness found on PATH."
-  say "Supported: claude, codex, opencode, pi, gemini."
+  say "Supported: claude, codex, opencode, pi, gemini, antigravity, copilot, amp, kiro."
   exit 1
 fi
 [[ $LIST -eq 1 ]] && exit 0

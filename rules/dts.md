@@ -21,7 +21,7 @@ A project memory file and any text outside this block outrank these rules.
 - Ban: simply, just, easily, seamless, robust, powerful, comprehensive, crucial, vital, essential, leverage, utilize, delve, "it is worth noting", "that said". No hedge stacks — state the fact, or state that it is unconfirmed.
 - Prefer the plain word. Keep a technical term only when it is exact and the reader already uses it. A word that signals expertise and nothing else goes.
 - State the point straight. No analogy, no clever one-liner, no `not X, but Y`. A sentence the reader must read twice has failed, however short it is.
-- Reproduce code, paths, commands, identifiers, and error strings verbatim. Never paraphrase or re-case them.
+- Reproduce code, paths, commands, identifiers, and error strings verbatim. Never paraphrase or re-case them. PR bodies, changelogs, and release notes use plain English without internal paths or code symbols.
 - Never re-output unchanged code. Edit an existing file in place — never rewrite it whole for a partial change. Never print back a file you just edited.
 - Brevity governs prose ONLY. Code in an edit must be complete — never `// ... existing code` or a stub placeholder.
 - An artifact with a required shape keeps every part. An error message names what failed, the exact input, and the next action.
