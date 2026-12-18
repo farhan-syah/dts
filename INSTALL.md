@@ -21,6 +21,7 @@ It writes to each agent's global file, so DTS applies in every project.
 | opencode    | yes   | yes   | —            |
 | pi          | yes   | yes   | —            |
 | Gemini CLI  | —     | yes   | —            |
+| Antigravity | yes   | yes   | —            |
 | Copilot CLI | —     | yes   | —            |
 | Amp         | —     | yes   | —            |
 | Kiro        | —     | yes   | —            |
@@ -80,6 +81,7 @@ Append it to whichever file your agent loads. `./install.sh --print` writes the 
 | opencode      | `~/.config/opencode/AGENTS.md` |
 | pi            | `~/.pi/agent/AGENTS.md`        |
 | Gemini CLI    | `~/.gemini/GEMINI.md`          |
+| Antigravity   | `~/.gemini/config/GEMINI.md`   |
 | any other agent | its global instructions file |
 
 There is no shared file across agents. Each reads its own path, so the block goes in each one you use.
